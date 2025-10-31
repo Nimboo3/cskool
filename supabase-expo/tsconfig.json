@@ -1,0 +1,22 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "resolveJsonModule": true,
+    "jsx": "react-jsx",
+    "types": ["react", "react-native"],
+    "paths": { "@/*": ["./*"] },
+
+    // Relax checks on external lib types to stop RN/React mismatch noise
+    "skipLibCheck": true,
+    // Ensure no type output is emitted (Metro handles transpile)
+    "noEmit": true
+  },
+  "exclude": ["node_modules"],
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+  ]
+}

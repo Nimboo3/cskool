@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Supabase: start (Docker)",
+      "type": "shell",
+      "command": "supabase start",
+      "options": { "cwd": "${workspaceFolder}\\supabase" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Web: dev (Next.js)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}\\nextjs" },
+      "problemMatcher": ["$eslint-stylish"]
+    },
+    {
+      "label": "Mobile: dev (Expo)",
+      "type": "shell",
+      "command": "npm start",
+      "options": { "cwd": "${workspaceFolder}\\supabase-expo-template" },
+      "problemMatcher": []
+    }
+  ]
+}
